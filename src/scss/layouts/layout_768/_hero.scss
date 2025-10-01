@@ -1,0 +1,10 @@
+.hero {
+  @include e(title) {
+    font-size: 2rem;
+  }
+  @include e(button) {
+    &:hover {
+      background: $btnhover;
+    }
+  }
+}

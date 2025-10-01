@@ -3,12 +3,8 @@ html {
 }
 
 body {
-  @include getCssVar(font-family);
-  font-size: 1rem;
-}
-
-.container {
-  max-width: 1200px;
-  margin: auto;
-  padding: 0 12px;
+  margin: 0;
+  font-family: $baseFontFamily;
+  color: $grey;
+  background: $white;
 }

@@ -1,0 +1,27 @@
+.footer {
+  background: $black;
+  color: $footercol;
+  text-align: center;
+  padding: 25px 20px;
+  @include e(container) {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  @include e(text) {
+    order: 1;
+    font-size: 1.25rem;
+    margin: 20px 0;
+  }
+  @include e(social) {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  @include e(link) {
+    font-size: 1rem;
+    color: $btnbgr;
+    text-decoration: none;
+  }
+}

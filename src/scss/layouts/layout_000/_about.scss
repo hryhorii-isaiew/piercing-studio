@@ -1,0 +1,18 @@
+.about {
+  padding: 60px 20px;
+  background: $aboutbgr;
+  text-align: center;
+  @include e(container) {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  @include e(title) {
+    font-size: 1.75rem;
+    margin-bottom: 20px;
+  }
+  @include e(container) {
+    font-size: 1.25rem;
+    font-weight: $mediumFontWeight;
+    line-height: 1.6;
+  }
+}

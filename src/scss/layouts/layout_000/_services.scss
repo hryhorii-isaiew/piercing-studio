@@ -1,0 +1,38 @@
+.services {
+  background: $servbgr;
+  padding: 60px 20px;
+  @include e(container) {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  @include e(title) {
+    text-align: center;
+    font-size: 1.75rem;
+    margin-bottom: 40px;
+  }
+  @include e(list) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+}
+
+.service-card {
+  background: $white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  max-width: 300px;
+  transition: transform 0.3s;
+  text-align: center;
+  @include e(title) {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: $btnbgr;
+  }
+  @include e(desc) {
+    font-size: 0.875rem;
+    color: $grey;
+  }
+}

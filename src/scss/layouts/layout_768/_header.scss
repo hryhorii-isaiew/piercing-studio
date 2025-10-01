@@ -1,0 +1,7 @@
+.nav {
+  @include e(link) {
+    &:hover {
+      color: $btnbgr;
+    }
+  }
+}

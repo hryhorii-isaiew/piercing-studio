@@ -1,0 +1,13 @@
+.header {
+  @include e(container) {
+    flex-direction: row;
+  }
+  @include e(logo) {
+    margin-bottom: 0;
+  }
+}
+.nav {
+  @include e(list) {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,7 @@
+.gallery {
+  @include e(item) {
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}

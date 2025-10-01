@@ -1,0 +1,9 @@
+.footer {
+  @include e(container) {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  @include e(social) {
+    align-items: center;
+  }
+}

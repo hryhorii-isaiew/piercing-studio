@@ -8,21 +8,97 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div class="container">
-      <h1>Index.html</h1>
-      <a href="about.html">About.html</a>
+    <!-- Header -->
+    <header class="header">
+      <div class="header__container">
+        <div class="header__logo">PierceArt</div>
+        <nav class="header__nav nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#about" class="nav__link">About Us</a>
+            </li>
+            <li class="nav__item">
+              <a href="#gallery" class="nav__link">Gallery</a>
+            </li>
+            <li class="nav__item">
+              <a href="#services" class="nav__link">Services</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contacts" class="nav__link">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-      <form>
-        <div>
-          <label for=""> Name</label>
-          <input type="text" />
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Professional Piercing Studio</h1>
+        <p class="hero__subtitle">Beauty, Style and Safety</p>
+        <a href="#services" class="hero__button button">Sign Up</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="about__container">
+        <h2 class="about__title">About our studio</h2>
+        <p class="about__text">
+          In our studio we use only sterile instruments and professional
+          jewelry. We help you emphasize your individuality in a safe and
+          stylish way.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery">
+      <h2 class="gallery__title">Our Works</h2>
+      <div class="gallery__grid">
+        <img src="/i/piercing1.jpg" alt="Piercing ear" class="gallery__item" />
+        <img src="/i/piercing2.jpg" alt="Piercing nose" class="gallery__item" />
+        <img src="/i/piercing3.jpg" alt="Piercing lip" class="gallery__item" />
+        <img
+          src="/i/piercing4.jpg"
+          alt="Piercing eyebrow"
+          class="gallery__item"
+        />
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+      <div class="services__container">
+        <h2 class="services__title">Our services</h2>
+        <div class="services__list">
+          <article class="service-card">
+            <h3 class="service-card__title">Ear piercing</h3>
+            <p class="service-card__desc">
+              Earlobe and cartilage piercings with jewelry.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Nose piercing</h3>
+            <p class="service-card__desc">Classic and modern options.</p>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Exotic piercing</h3>
+            <p class="service-card__desc">Navel, tongue and unusual areas.</p>
+          </article>
         </div>
-        <div><button>Click me</button></div>
-      </form>
-    </div>
+      </div>
+    </section>
 
-    <!--  JavaScript here -->
-    <!-- <script src="js/app.js"></script> -->
-    <script src="js/script.js"></script>
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+      <div class="footer__container">
+        <p class="footer__text">© 2025 PierceArt. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__link">Instagram</a>
+          <a href="#" class="footer__link">TikTok</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,0 +1,37 @@
+.header {
+  background: $black;
+  color: $white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  @include e(container) {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  @include e(logo) {
+    font-size: 1.375rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+}
+.nav {
+  @include e(list) {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  @include e(link) {
+    color: $white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+}
